@@ -1,0 +1,12 @@
+       IDENTIFICATION DIVISION.
+       PROGRAM-ID. HELLOWORLD.
+       AUTHOR. 06-14-2025 DAVID FERRELL.
+       
+       DATA DIVISION.
+       WORKING-STORAGE SECTION.
+       01  WS-MESSAGE PIC X(256) VALUE "Hello, David. It's late!".
+       
+       PROCEDURE DIVISION.
+           DISPLAY WS-MESSAGE.
+           STOP RUN.
+       
